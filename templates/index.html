@@ -1,0 +1,21 @@
+<!-- index.html -->
+<DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <div class="ad-slot ad-leaderboard" data-ad-size="728x90"><!-- AD 728x90 --></div>
+        <form id="autofillForm" method="POST" action="/api/save_template">
+            <label for="website">Website:</label><br>
+            <input type="text" id="website" name="website" required><br>
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username" required><br>
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required><br>
+            <button type="submit">Save Template</button>
+        </form>
+        <div class="ad-slot ad-rectangle" data-ad-size="300x250"><!-- AD 300x250 --></div>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+    </body>
+</html>

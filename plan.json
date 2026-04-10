@@ -1,0 +1,41 @@
+{
+  "project_slug": "html-form-auto-filler",
+  "description": "A standalone web tool for streamlining form filling processes across various websites and browsers.",
+  "pip_packages": [
+    "flask",
+    "wtforms",
+    "sqlalchemy"
+  ],
+  "file_structure": {
+    "app.py": "Main application file containing routes and controllers.",
+    "templates/index.html": "Homepage template with form autofill options.",
+    "templates/dashboard.html": "User dashboard for managing autofill templates.",
+    "static/style.css": "CSS styles for the user interface.",
+    "static/app.js": "JavaScript for handling form autofill functionality."
+  },
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/",
+      "returns": "Homepage with form autofill options."
+    },
+    {
+      "method": "POST",
+      "path": "/api/save_template",
+      "returns": "JSON success/error on saving autofill template."
+    },
+    {
+      "method": "GET",
+      "path": "/api/load_template",
+      "returns": "JSON autofill template data."
+    }
+  ],
+  "demo_data": "Demo data includes a few pre-defined templates for common online forms.",
+  "start_command": "python3 app.py",
+  "test_url": "http://localhost:5000",
+  "ad_slots": [
+    "leaderboard above tool (728x90)",
+    "rectangle beside output (300x250)"
+  ],
+  "feasibility": "BUILDABLE"
+}
